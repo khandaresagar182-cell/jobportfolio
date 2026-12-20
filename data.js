@@ -1,67 +1,86 @@
-// All page content lives here. Entries marked "Sample" are placeholders: replace with real details.
+// All page content lives here. A section whose list is empty is hidden, along with its menu link.
 window.PORTFOLIO = {
-  profile:
-    "Lecturer in AI & ML Engineering at Yashoda Technical Campus, Faculty of Polytechnic, Satara, with a B.E. (Mech), M.Tech (CSE), a PG Diploma in Data Analysis from State University of New York, and a background in Data Science. Teaches and mentors students in artificial intelligence and data science, and contributes to research, faculty development and industry-aligned learning. (Sample text: replace with your own summary.)",
-  focus: ["Machine Learning", "Data Science", "Data Analysis", "Applied AI for Education"],
+  tagline: "AI & Machine Learning Enthusiast · Technology Educator",
+  profile: [
+    "I am a technology enthusiast, educator and aspiring researcher with a strong interest in Artificial Intelligence, Machine Learning, Data Science and emerging technologies. I currently work as a Lecturer in the Artificial Intelligence & Machine Learning Department at Yashoda Technical Campus, Satara, where I contribute to teaching, academic development, student mentoring, technical training and placement-related activities.",
+    "I completed my Bachelor of Engineering (B.E.) in Mechanical Engineering in 2020 and went on to develop a strong interest in computer science and intelligent technologies. I am now pursuing a Master of Technology (M.Tech) in Computer Science & Engineering at Yashoda Technical Campus, Satara, while continuing my professional journey in academics.",
+    "My academic and technical interests include Machine Learning, Deep Learning, Natural Language Processing, Generative AI, Large Language Models (LLMs), Transfer Learning and Python Programming. I enjoy exploring new technologies, building practical projects and simplifying complex technical concepts for students through hands-on learning.",
+    "Beyond classroom teaching, I contribute to curriculum development, technical workshops, student projects, internships, industry-oriented training, placement activities and institutional initiatives. I believe in bridging the gap between academic knowledge and real-world industry requirements by helping students develop practical skills, problem-solving ability and innovative thinking.",
+    "My vision is to keep learning, innovating and contributing to Artificial Intelligence and Computer Science, while inspiring students to become skilled, confident and industry-ready professionals."
+  ],
+  focus: ["Machine Learning", "Deep Learning", "Natural Language Processing", "Generative AI", "Large Language Models", "Transfer Learning", "Python Programming"],
   facts: [
     ["Designation", "Lecturer"],
-    ["Department", "AI & ML Engineering"],
+    ["Department", "Artificial Intelligence & Machine Learning"],
     ["Institute", "Yashoda Technical Campus, Faculty of Polytechnic, Satara"],
-    ["Qualification", "Data Science; PG Dip. Data Analysis (State University of New York); M.Tech (CSE Pur.); B.E. (Mech)"],
-    ["Areas of interest", "Artificial Intelligence, Data Science, Machine Learning"]
+    ["Qualification", "M.Tech, Computer Science & Engineering (pursuing), Yashoda Technical Campus, Satara · B.E., Mechanical Engineering (2020)"],
+    ["Areas of interest", ["Machine Learning", "Deep Learning", "Natural Language Processing", "Generative AI", "Large Language Models (LLMs)", "Transfer Learning", "Application Development", "Python Programming"]]
   ],
   experience: [
-    { period: "2022 - Present", role: "Lecturer", org: "AI & ML Engineering, Yashoda Technical Campus, Faculty of Polytechnic, Satara", note: "Sample: teaching, mentoring and research guidance." },
-    { period: "2019 - 2022", role: "Lecturer", org: "Sample Engineering College", note: "Sample: taught core computer engineering subjects." }
+    { period: "Sept 2024 – Present", role: "Lecturer", org: "AI & ML Engineering, Yashoda Technical Campus, Faculty of Polytechnic, Satara", note: "Teaching, academic development, student mentoring, technical training and placement-related activities." },
+    { period: "Jun 2024 – Nov 2024", role: "Data Scientist Consultant", org: "Meganexus Holds Co Ltd, UK" },
+    { period: "Nov 2023 – Jun 2024", role: "Data Analyst", org: "360 DigitMG Innodatics, Pune" },
+    { period: "Dec 2020 – Feb 2023", role: "Associate Data Scientist", org: "Octrans Technology Pvt Ltd, Pune" }
   ],
-  // Sample data: replace with actual subjects and results.
+  // passed: null means the result has not been declared yet.
   subjects: [
-    { name: "Sample: Machine Learning", term: "TE, Sem V (2023-24)", students: 62, passed: 58, grade: "Distinction" },
-    { name: "Sample: Data Structures", term: "SE, Sem III (2023-24)", students: 70, passed: 61, grade: "First Class" },
-    { name: "Sample: Python Programming", term: "FE, Sem II (2022-23)", students: 66, passed: 60, grade: "First Class" },
-    { name: "Sample: Big Data Analytics", term: "BE, Sem VII (2022-23)", students: 58, passed: 57, grade: "Distinction" }
+    { name: "Statistical Modelling for Machine Learning", terms: [{ term: "2024-25 (Odd)", students: 39, passed: 30 }] },
+    { name: "Data Story Telling & Visualisation", terms: [{ term: "2024-25 (Odd)", students: 39, passed: 39 }] },
+    { name: "Mathematics for Machine Learning", terms: [{ term: "2024-25 (Even)", students: 39, passed: 32 }] },
+    { name: "UI & UX Design", terms: [{ term: "2024-25 (Odd)", students: 39, passed: 39 }] },
+    { name: "Algorithm in AI & ML", terms: [
+      { term: "2025-26 (Odd)", students: 32, passed: 32 },
+      { term: "2026-27 (Odd)", students: 58, passed: null }
+    ]},
+    { name: "Natural Language Processing", terms: [{ term: "2025-26 (Odd)", students: 32, passed: 32 }] },
+    { name: "Advanced Algorithm in AI & ML", terms: [
+      { term: "2025-26 (Odd)", students: 32, passed: 32 },
+      { term: "2026-27 (Even)", students: 58, passed: null }
+    ]},
+    { name: "Network Management Administration", terms: [{ term: "2025-26 (Odd)", students: 32, passed: 32 }] },
+    { name: "Mobile Application Development", terms: [{ term: "2026-27", students: 58, passed: 58 }] }
   ],
   fdp: [
-    { year: "2024", items: [
-      { title: "Sample FDP on Generative AI for Educators", org: "Sample Institute", dur: "5 days" },
-      { title: "Sample STTP on Machine Learning with Python", org: "Sample College of Engineering", dur: "1 week" }
+    { year: "2026", items: [
+      { title: "Transforming Ideas into Innovation: AI & ML Research Publication & Entrepreneurship" },
+      { title: "AI & ML-Driven Tools for the Modern Technical Classroom" }
     ]},
-    { year: "2023", items: [
-      { title: "Sample Workshop on Outcome Based Education", org: "Sample University", dur: "2 days" },
-      { title: "Sample FDP on Data Science Foundations", org: "Sample Institute", dur: "5 days" }
+    { year: "2025", items: [
+      { title: "Electric Mobility and Renewable Energy for a Sustainable Future" },
+      { title: "Holistic OBE Implementation" },
+      { title: "Strategies for Research & Development Using AI" },
+      { title: "Innovation in Teaching-Learning" }
+    ]},
+    { year: "2024", items: [
+      { title: "Empowering Educators on Cloud Computing" },
+      { title: "Various Initiatives of AICTE for Better Development of Institutions, Faculty & Students" },
+      { title: "UI & UX Design: Bridging Creativity & Usability" },
+      { title: "Imminent Innovations for Interdisciplinary Applications Using AI" }
     ]}
   ],
   certs: [
-    { title: "Sample: Introduction to Machine Learning", by: "NPTEL", note: "Elite certificate" },
-    { title: "Sample: Data Science for Engineers", by: "SWAYAM", note: "Certificate of completion" },
-    { title: "Sample: Python for Data Science", by: "NPTEL", note: "Certificate of completion" },
-    { title: "Sample: Deep Learning Specialization", by: "MOOC", note: "Verified certificate" }
+    { title: "Python for Data Science", by: "NPTEL", note: "Online certification course" },
+    { title: "Machine Learning in Hindi", by: "NPTEL", note: "Online certification course" },
+    { title: "Fundamentals of Data Analytics", by: "NASSCOM", note: "Gold Medal · 80.00%" },
+    { title: "Data Analytics", by: "SUNY Potsdam, USA", note: "The State University of New York at Potsdam, USA, in association with the National Education Foundation, Washington DC, USA" }
   ],
   lectures: [
-    { date: "Mar 2024", title: "Sample lecture: Getting Started with Machine Learning", venue: "Sample Polytechnic College" },
-    { date: "Sep 2023", title: "Sample lecture: Careers in AI and Data Science", venue: "Sample Junior College" },
-    { date: "Jan 2023", title: "Sample lecture: Python for Beginners", venue: "Sample Engineering College" }
+    { title: "The Future of InsurTech: Data, AI & Innovation", venue: "McLarens Insurance Surveyor & Loss Adjusters India Pvt Ltd, Pune" }
   ],
   publications: [
-    { type: "journal", title: "Sample paper title on machine learning applications", venue: "Sample International Journal of Engineering Research", year: "2024", link: "" },
-    { type: "journal", title: "Sample paper title on data analytics in education", venue: "Sample Journal of Computer Science", year: "2023", link: "" },
-    { type: "conference", title: "Sample conference paper on AI-driven decision support", venue: "Sample International Conference on Emerging Technologies", year: "2024", link: "" },
-    { type: "conference", title: "Sample conference paper on predictive modelling", venue: "Sample National Conference on Data Science", year: "2023", link: "" }
+    { type: "paper", title: "AI SmartDrive: Deep Learning Framework to Monitor and Detect Driver Drowsiness using CNN-RNN Hybrids", venue: "", year: "", link: "" },
+    { type: "conference", title: "3rd International Conference on Sustainable Computing and Smart Systems (ICSCSS 2025)", venue: "20–22 August 2025", year: "2025", link: "" }
   ],
-  patents: [
-    { title: "Sample patent: Intelligent attendance monitoring system", status: "Published", id: "Application No. to be added" },
-    { title: "Sample patent: Adaptive learning recommendation method", status: "Filed", id: "Application No. to be added" }
-  ],
+  // No patents yet: add entries here and the section reappears.
+  patents: [],
   recognition: [
-    { title: "Sample Best Faculty Award", by: "Yashoda Technical Campus", year: "2024", feature: true },
-    { title: "Sample Outstanding Paper Presentation", by: "Sample Conference", year: "2023" },
-    { title: "Sample Mentor of Winning Student Team", by: "Sample Hackathon", year: "2023" },
-    { title: "Sample Appreciation for Academic Contribution", by: "Sample University", year: "2022" }
+    { title: "100% Result in Algorithm in AI & ML", by: "All 32 students passed · Odd Semester", year: "2025-26", feature: true },
+    { title: "100% Result in Advanced Algorithm in AI & ML", by: "All 32 students passed · Odd Semester", year: "2025-26" }
   ],
   contact: {
-    email: "name@example.com",
+    emails: ["dspratham.gosavi@gmail.com", "prathameshgosavi_poly@yes.edu.in"],
     github: "https://github.com/pratham1904",
-    phone: "+91 00000 00000",
+    phone: "+91 95970 51717",
     address: "47, Vyanketpura Peth, More Colony Road, Satara, 415 002, Maharashtra, India"
   }
 };

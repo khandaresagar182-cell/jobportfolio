@@ -4,9 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Mr. Prathamesh R Gosavi | Lecturer, AI &amp; ML</title>
-  <meta name="description" content="Academic portfolio: profile, experience, subjects taught, FDP/STTP workshops, certifications, guest lectures, publications, patents and achievements.">
+  <meta name="description" content="Mr. Prathamesh R Gosavi, Lecturer in AI &amp; ML Engineering at Yashoda Technical Campus, Satara: profile, experience, subjects taught, FDPs, certifications, guest lectures, research and achievements.">
   <meta name="theme-color" content="#0c2250">
   <link rel="preload" href="assets/fonts/Outfit.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/photo.jpg" as="image" fetchpriority="high">
   <link rel="stylesheet" href="fonts.css">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -25,9 +26,10 @@
     <nav aria-label="Sections">
       <ul>
         <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#profile">Profile &amp; Experience</a></li>
         <li><a href="#subjects">Subjects</a></li>
         <li><a href="#fdp">FDP / STTP / Workshops</a></li>
-        <li><a href="#certs">NPTEL / SWAYAM / MOOC</a></li>
+        <li><a href="#certs">NPTEL / NASSCOM / Certifications</a></li>
         <li><a href="#lectures">Guest Lectures</a></li>
         <li><a href="#research">Research Publications</a></li>
         <li><a href="#patents">Patents</a></li>
@@ -43,17 +45,17 @@
       <div class="hero-facets" aria-hidden="true"></div>
       <canvas class="hero-net" aria-hidden="true"></canvas>
       <figure class="portrait">
-        <!-- Replace assets/photo.jpg with the real portrait (approx 780x1000). Falls back to initials. -->
-        <img src="assets/photo.jpg" alt="Portrait of Mr. Prathamesh R Gosavi" width="390" height="500" fetchpriority="high"
+        <img src="assets/photo.jpg" alt="Portrait of Mr. Prathamesh R Gosavi" width="1077" height="1270" fetchpriority="high" decoding="async"
              onerror="this.remove()">
         <span class="portrait-fallback" aria-hidden="true">PG</span>
       </figure>
       <div class="hero-text">
         <h1 translate="no">Mr. Prathamesh R Gosavi</h1>
-        <p class="deg">Data Science, PG Dip. Data Analysis (State University of New York), M.Tech (CSE Pur.), B.E. (Mech)</p>
+        <p class="deg">M.Tech (CSE, pursuing) &middot; B.E. (Mechanical)</p>
         <p>Lecturer</p>
         <p>AI &amp; ML Engineering</p>
         <p>Yashoda Technical Campus, Faculty of Polytechnic, Satara</p>
+        <p class="tagline" id="tagline"></p>
         <p class="typed" aria-label="Focus areas"><span id="typed"></span><span class="caret" aria-hidden="true"></span></p>
         <div class="hero-cta">
           <a class="btn" href="#contact">Contact Me</a>
@@ -70,9 +72,7 @@
     <section class="sec profile" id="profile">
       <h2>Profile</h2>
       <div class="profile-grid">
-        <div class="prose reveal">
-          <p id="profile-text"></p>
-        </div>
+        <div class="prose reveal" id="profile-text"></div>
         <dl class="facts reveal" id="facts"></dl>
       </div>
       <div class="exp">
@@ -82,36 +82,36 @@
     </section>
 
     <!-- SUBJECTS -->
-    <section class="sec alt" id="subjects">
-      <h2>Subjects</h2>
+    <section class="sec" id="subjects">
+      <h2>Subjects Taught &amp; Results</h2>
+      <dl class="stats reveal" id="subject-stats"></dl>
       <div class="table-wrap reveal" tabindex="0" role="region" aria-label="Subjects taught and results">
-        <table class="subjects">
+        <table class="subjects" id="subject-table">
           <thead><tr>
-            <th scope="col">Subject Name</th><th scope="col">Semester / Year</th>
+            <th scope="col">Subject Name</th><th scope="col">Academic Year</th>
             <th scope="col" class="num">Students</th><th scope="col" class="num">Passed</th>
             <th scope="col" class="num">Failed</th><th scope="col" class="num">Pass %</th>
-            <th scope="col">Result / Grade</th>
+            <th scope="col">Result</th>
           </tr></thead>
-          <tbody id="subject-rows"></tbody>
         </table>
       </div>
     </section>
 
     <!-- FDP -->
-    <section class="sec alt" id="fdp">
+    <section class="sec" id="fdp">
       <h2>FDP / STTP / Workshops Attended</h2>
       <div id="fdp-list" class="year-groups"></div>
     </section>
 
     <!-- CERTS -->
     <section class="sec" id="certs">
-      <h2>NPTEL / SWAYAM / MOOC Certifications</h2>
+      <h2>NPTEL, NASSCOM &amp; Other Certifications</h2>
       <div id="cert-grid" class="cert-grid"></div>
     </section>
 
     <!-- LECTURES -->
-    <section class="sec alt" id="lectures">
-      <h2>Guest Lectures Conducted</h2>
+    <section class="sec" id="lectures">
+      <h2>Guest Lectures Delivered</h2>
       <ol id="lecture-list" class="timeline"></ol>
     </section>
 
@@ -119,14 +119,14 @@
     <section class="sec" id="research">
       <h2>Research Publications &amp; Conferences</h2>
       <div class="tabs" role="tablist" aria-label="Publication type">
-        <button role="tab" aria-selected="true" data-tab="journal" id="tab-journal" aria-controls="pub-list">Journals</button>
+        <button role="tab" aria-selected="true" data-tab="paper" id="tab-paper" aria-controls="pub-list">Research Papers</button>
         <button role="tab" aria-selected="false" data-tab="conference" id="tab-conference" aria-controls="pub-list">Conferences</button>
       </div>
-      <ul id="pub-list" class="pubs" role="tabpanel" aria-labelledby="tab-journal"></ul>
+      <ul id="pub-list" class="pubs" role="tabpanel" aria-labelledby="tab-paper"></ul>
     </section>
 
     <!-- PATENTS -->
-    <section class="sec alt" id="patents">
+    <section class="sec" id="patents">
       <h2>Patents</h2>
       <div id="patent-grid" class="patent-grid"></div>
     </section>
